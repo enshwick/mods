@@ -119,7 +119,7 @@ runs:
     # a version it lacks falls back to cargo-binstall.
     - uses: taiki-e/install-action@893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e # v2.90.10
       with:
-        tool: cargo-xwin@0.24.1${{ inputs.tools != '' && format(',{0}', inputs.tools) || '' }}
+        tool: cargo-xwin@0.24.2${{ inputs.tools != '' && format(',{0}', inputs.tools) || '' }}
 
     - name: Install gh
       if: inputs.gh == 'true'

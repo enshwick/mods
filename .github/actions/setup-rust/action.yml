@@ -117,7 +117,7 @@ runs:
 
     # Every version here must be in install-action's manifests at this SHA:
     # a version it lacks falls back to cargo-binstall.
-    - uses: taiki-e/install-action@893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e # v2.90.10
+    - uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
       with:
         tool: cargo-xwin@0.24.2${{ inputs.tools != '' && format(',{0}', inputs.tools) || '' }}
 

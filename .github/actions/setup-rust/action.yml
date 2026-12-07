@@ -125,8 +125,8 @@ runs:
       if: inputs.gh == 'true'
       shell: bash
       env:
-        GH_TAG: v2.106.0
-        GH_SHA256: a476449fa9625413c54a3734eded62e9e480e49f421ff08e7f3b3879c059a033
+        GH_TAG: v2.106.1
+        GH_SHA256: 1bbab1a7006c882dcfb729ea48dd592958b0a681b38da26692018f941955266d
       run: | # zizmor: ignore[github-env] fixed paths only
         # The pin names the release tag, which Renovate looks releases up by.
         GH_VERSION="${GH_TAG#v}"

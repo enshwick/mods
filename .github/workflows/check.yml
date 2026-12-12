@@ -112,7 +112,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: enshwick/docs
-          ref: 350ad4870e63bd6d40c8652088d7c6939bcb7e75 # main
+          ref: 59c25eceed7724f4ce4aa92061b3e5e34211eaca # main
           path: .site
           persist-credentials: false
 

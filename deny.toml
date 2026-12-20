@@ -14,6 +14,8 @@ multiple-versions = "deny"
 # Duplicates allowed on purpose, each with its reason.
 skip = [
     { crate = "syn@2", reason = "zeroize_derive, under zip in xtask, has not moved to syn 3" },
+    { crate = "windows-link@0.2", reason = "parking_lot_core 0.9, under mlua in the probe, has not moved to windows-link 0.101" },
+    { crate = "windows-sys@0.61", reason = "winapi-util 0.1, under criterion's walkdir, accepts windows-sys up to 0.61" },
 ]
 allow-wildcard-paths = true
 wildcards = "deny"

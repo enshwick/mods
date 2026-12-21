@@ -29,11 +29,11 @@ loader = "v1.0.0"
 
 [workspace.dependencies]
 # The platform from git, at a commit of its main branch.
-enshwick = { git = "https://github.com/enshwick/enshwick", rev = "6518b9967d028ba53094b0d556f7a99c55d634cb" }
-enshwick-gamedata = { git = "https://github.com/enshwick/enshwick", rev = "6518b9967d028ba53094b0d556f7a99c55d634cb" }
-enshwick-luau = { git = "https://github.com/enshwick/enshwick", rev = "6518b9967d028ba53094b0d556f7a99c55d634cb" }
+enshwick = { git = "https://github.com/enshwick/enshwick", rev = "196831b65ac046db0590011dccdc8a0c1eca3fc8" }
+enshwick-gamedata = { git = "https://github.com/enshwick/enshwick", rev = "196831b65ac046db0590011dccdc8a0c1eca3fc8" }
+enshwick-luau = { git = "https://github.com/enshwick/enshwick", rev = "196831b65ac046db0590011dccdc8a0c1eca3fc8" }
 # The crate rules and changelog reader the tasks share with the platform's.
-cargo-enshwick = { git = "https://github.com/enshwick/enshwick", rev = "6518b9967d028ba53094b0d556f7a99c55d634cb", default-features = false }
+cargo-enshwick = { git = "https://github.com/enshwick/enshwick", rev = "196831b65ac046db0590011dccdc8a0c1eca3fc8", default-features = false }
 
 # What more than one package takes, each at one version; a member adds the
 # features it needs.

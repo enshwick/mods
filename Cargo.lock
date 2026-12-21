@@ -151,8 +151,8 @@ checksum = "34fb07aac3b9f547c7af8dc897dfe73c10847b6c71130c364bdd7891d979c816"
 
 [[package]]
 name = "cargo-enshwick"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "serde_json",
  "thiserror",
@@ -473,8 +473,8 @@ checksum = "edd0f118536f44f5ccd48bcb8b111bdc3de888b58c74639dfb034a357d0f206d"
 
 [[package]]
 name = "enshwick"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "document-features",
  "enshwick-abi",
@@ -494,8 +494,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-abi"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "bytemuck",
  "enshwick-values",
@@ -505,8 +505,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-actions"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "bytemuck",
  "enshwick-abi",
@@ -545,8 +545,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-base"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "aho-corasick",
  "bytemuck",
@@ -586,8 +586,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-content"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "bcdec_rs",
  "enshwick-abi",
@@ -603,8 +603,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-core"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "enshwick-abi",
  "enshwick-actions",
@@ -623,8 +623,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-fake"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "bytemuck",
  "enshwick-base",
@@ -647,8 +647,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-gamedata"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "ed25519-dalek",
  "enshwick-base",
@@ -668,8 +668,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-inventory"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "enshwick-abi",
  "enshwick-base",
@@ -686,8 +686,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-knowledge"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "arc-swap",
  "enshwick-abi",
@@ -705,8 +705,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-luau"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "arc-swap",
  "enshwick-core",
@@ -718,8 +718,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-macros"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -750,8 +750,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-packs"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "enshwick-abi",
  "enshwick-base",
@@ -836,8 +836,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-typed"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "enshwick-values",
  "thiserror",
@@ -845,8 +845,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-ui"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "claxon",
  "enshwick-abi",
@@ -865,8 +865,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-values"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "bytemuck",
  "const-sha1",
@@ -879,8 +879,8 @@ dependencies = [
 
 [[package]]
 name = "enshwick-world"
-version = "1.0.0-alpha.17"
-source = "git+https://github.com/enshwick/enshwick?rev=6518b9967d028ba53094b0d556f7a99c55d634cb#6518b9967d028ba53094b0d556f7a99c55d634cb"
+version = "1.0.0"
+source = "git+https://github.com/enshwick/enshwick?rev=196831b65ac046db0590011dccdc8a0c1eca3fc8#196831b65ac046db0590011dccdc8a0c1eca3fc8"
 dependencies = [
  "enshwick-abi",
  "enshwick-base",
